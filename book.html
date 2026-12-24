@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <form action="index.php" method="post" enctype="multipart/form-data" style="background-color: beige;">
+
+        <label for="username">username: </style></style></label>
+        <input type="text" id="username" placeholder="statistics" minlength="4" required style="background-color: aqua;"><br><br>
+
+        <label for="password">password:</label>
+        <input type="password" id="password"minlength="4" maxlength="9" required  style="background-color: antiquewhite;" ><br><br>
+
+        <label for="email">email:</label>
+        <input type="email" placeholder="abcdef@gmail.com" id="email"><br><br>
+
+        <label for="phone #">phone #:</label>
+        <input type="tel" placeholder="012-345-6789" pattern="{0-9}(3)-[0-9](3)-[0-9](4)" id="tel"><br><br>
+
+        <label for="birthdate">birthdate:</label>
+        <input type="date" id="birthdate"><br><br>
+
+         <label for="quantity">quantity:</label>
+         <input type="number" min="0" max="99" value="1" id="quantity"><br>
+
+         <label for="title">title</label>
+
+         <label for="MR.">MR.</label>
+         <input type="radio" id="MR." value="MR." name="title">
+         <label for="MS.">MS.</label>
+           <input type="radio" id="MS." value="MS." name="title">
+         <label for="Phd.">Phd.</label>
+          <input type="radio" id="Phd." value="phd." name="title"><br>
+
+           <label for="payment">payment</label>
+           <select id="payment">
+            <option value="visa">visa</option>
+            <option value="mastercard">mastercard</option>
+            <option value="verve">verve</option>
+           </select><br>
+
+           <label for="subscribe">subscribe</label>
+           <input type="checkbox" id="subscribe"><br>
+
+           <label for="comment">comment:</label>
+           <textarea id="comment" rows="5" cols="30"></textarea><br>
+
+           <label for="file">file:</label><br>
+           <input type="file" id="file" accept="image/png, image/jpeg"> 
+
+
+
+
+ <br><input type="reset"><br>
+       <br> <input type="submit">
+
+    </form>
+</body>
+</html>

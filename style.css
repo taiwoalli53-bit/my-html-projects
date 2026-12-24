@@ -1,0 +1,12 @@
+h1{
+    text-shadow: 3px 3px 5px hsla(144, 100%, 50%, 0.817),-3px -3px 5px hsla(263, 100%, 50%, 0.817);
+    border: 4px,dashed,cyan;
+    border-radius: 10px;
+}
+
+#box1{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(9, 51, 88);
+    box-shadow: 5px 5px 10px;
+}
